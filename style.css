@@ -1,0 +1,123 @@
+:root {
+  --cor-primaria: #4CAF50;
+  --cor-secundaria: #f4f4f4;
+  --cor-texto: #333;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Geral */
+body {
+  font-family: Arial, sans-serif;
+  color: var(--cor-texto);
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  background: var(--cor-secundaria);
+}
+
+nav a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: var(--cor-texto);
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  color: var(--cor-primaria);
+}
+
+/* Sections */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+/* Hero */
+.hero img {
+  margin-top: 20px;
+  max-width: 100%;
+}
+
+/* Recursos */
+.features-container {
+  display: flex;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+article {
+  flex: 1;
+  padding: 20px;
+  background: white;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* Tabela */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th {
+  background: var(--cor-primaria);
+  color: white;
+}
+
+td, th {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+/* Formulário */
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+}
+
+form input,
+form select,
+form button {
+  margin: 10px 0;
+  padding: 10px;
+}
+
+button {
+  background: var(--cor-primaria);
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: #3e8e41;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+  .features-container {
+    flex-direction: column;
+  }
+
+  form {
+    width: 100%;
+  }
+
+  button {
+    padding: 15px;
+  }
+}

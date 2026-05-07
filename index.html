@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeTrack</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>CodeTrack</h1>
+    <nav>
+      <a href="#recursos">Recursos</a>
+      <a href="#precos">Preços</a>
+      <a href="#waitlist">Assinar</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h2>Gerencie seu tempo como um dev profissional</h2>
+    <p>O CodeTrack ajuda você a focar, medir produtividade e evoluir no código.</p>
+    <img src="https://via.placeholder.com/400" alt="App CodeTrack">
+  </section>
+
+  <!-- Recursos -->
+  <section id="recursos">
+    <h2>Recursos</h2>
+
+    <div class="features-container">
+      <article>
+        <h3>Pomodoro Integrado</h3>
+        <p>Foque no código com ciclos de produtividade eficientes.</p>
+      </article>
+
+      <article>
+        <h3>Relatórios de Código</h3>
+        <p>Acompanhe seu progresso e tempo gasto em cada projeto.</p>
+      </article>
+
+      <article>
+        <h3>Bloqueador de Sites</h3>
+        <p>Evite distrações durante seu período de foco.</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- Preços -->
+  <section id="precos">
+    <h2>Preços</h2>
+
+    <table>
+      <tr>
+        <th>Plano</th>
+        <th>Gratuito</th>
+        <th>Pro</th>
+      </tr>
+      <tr>
+        <td>Preço</td>
+        <td>R$0</td>
+        <td>R$29/mês</td>
+      </tr>
+      <tr>
+        <td>Projetos simultâneos</td>
+        <td>2</td>
+        <td>Ilimitados</td>
+      </tr>
+      <tr>
+        <td>Suporte</td>
+        <td>Básico</td>
+        <td>Prioritário</td>
+      </tr>
+    </table>
+  </section>
+
+  <!-- Waitlist -->
+  <section id="waitlist">
+    <h2>Lista de Espera</h2>
+
+    <form>
+      <label for="nome">Nome:</label>
+      <input type="text" id="nome" required>
+
+      <label for="email">E-mail:</label>
+      <input type="email" id="email" required>
+
+      <label for="stack">Qual sua principal stack?</label>
+      <select id="stack">
+        <option>Front-end</option>
+        <option>Back-end</option>
+        <option>Fullstack</option>
+      </select>
+
+      <label>
+        <input type="checkbox">
+        Aceito receber novidades
+      </label>
+
+      <button type="submit">Entrar na lista</button>
+    </form>
+  </section>
+
+</body>
+</html>
